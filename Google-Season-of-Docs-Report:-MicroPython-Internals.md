@@ -63,10 +63,10 @@ maintainers before merge
 ## Opened PRs
 
 1. MicroPython Internals Outline
-- [Link to pullrequest](https://github.com/micropython/micropython/pull/6098)
+    - [Link to pullrequest](https://github.com/micropython/micropython/pull/6098)
 2. MicroPython Internals Documentation
-- [Link to pull request](https://github.com/micropython/micropython/pull/6543)
-- [Documentation preview](https://micropythpn.readthedocs.io/en/docs-chap1/develop/index.html)
+   - [Link to pull request](https://github.com/micropython/micropython/pull/6543)
+   - [Documentation preview](https://micropythpn.readthedocs.io/en/docs-chap1/develop/index.html)
 
 ## Opened issues
 
