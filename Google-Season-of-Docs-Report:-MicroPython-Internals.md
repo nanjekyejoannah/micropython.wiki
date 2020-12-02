@@ -43,9 +43,9 @@ During the community bonding period, I took tome to understand the project and r
 
 During document development,
 
-![alt text][[Documenting MicroPython Internals] 
+Inline-style: 
+![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Logo Title Text 1")
 
-[Documenting MicroPython Internals]: https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Documenting MicroPython Internals"
 
 
 
