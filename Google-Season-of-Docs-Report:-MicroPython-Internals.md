@@ -73,6 +73,20 @@ maintainers before merge
 1. https://github.com/micropython/micropython/issues/6440
 2. https://github.com/micropython/micropython/issues/6097
 
+# Miscellaneous
+
+I also, looked more into the garbage collection aspects of MicroPython and currently
+implementing copying to overcome the fragmentation that is the result of the current
+Mark-and-sweep gargabe collector in MicroPython. The idea is to achieve Mark-cpy collection
+in constrained memory spaces such as those supported by MicroPython. This technique is detailed
+more in chapter 10.3 of the [Garbage collection handbook](https://www.amazon.ca/Garbage-Collection-Handbook-Management-Algorithms-ebook/dp/B01MRDA69B).
+
+# Conclusion
+
+The last mile on the project is to address any final reviews before the documentation pull request is merged.
+I will also work on follow up pull requests for more documentation that we were not able to cover in the available
+and limited time. 
+
 
 
 
