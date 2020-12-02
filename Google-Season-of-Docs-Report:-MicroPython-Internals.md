@@ -10,44 +10,14 @@ The project adds MicroPython internals documentation to the already established 
 
 During the GSOD application period, I shared the following [documentation outline](https://github.com/micropython/micropython/pull/6098) that was reviewed by the community.
 
-1. Introduction
-- MicroPython Vs CPython
-- Getting and Building the Code
-* Clone the source code
-* Build the source code
-Running the tests
-Folder Structure
-The MicroPython Core Runtime
-The Grammar
-The Lexer
-The Parser
-The Compiler
-Emitting Bytecode
-Emitting Native Code
-Type Checking
-Memory Management
-Optimizations
-String Interning
-Open Addressing
-Linear Probing
-Support for C Modules
-Writing Tests
-Adding a Core Module
-The Public API
-The Dynamically Loaded Modules
-What really Happens when you run a MicroPython Program
-Implementing a MicroPython Library
-The Source files Structure
-Compiling the Module
-Compiling for a Port
-MicroPython Library Management
-Porting MicroPython to a new Platform
-Getting Started
-The Minimum Port
-Pin Mapping
-AF Mapping
-The Pin Module
-
+* 1\. Introduction
+    * 1.1\. MicroPython Vs CPython
+    * 1.3\. Getting Started 
+    * 1.3\. Folder Structure
+* 2\. The MicroPython Core Runtime
+    * 1.1\. MicroPython Vs CPython
+    * 1.3\. Getting Started 
+    * 1.3\. Folder Structure
 
 
 
