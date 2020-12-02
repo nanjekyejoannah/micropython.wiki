@@ -6,7 +6,7 @@ MicroPython is an alternate implementation of the Python programming language. I
 
 The project adds MicroPython internals documentation to the already established [](docs.micropython.org). From community feedback, one of the mentors, Jim Mussared advised we move this documentation under a “develop” section. The goal is to cover  MicroPython details from the perspective of a developer, working on the implementation of MicroPython itself. This will lead to a gentle contribution curve for anyone looking to get involved in the project.
 
-# Project Details
+# Technical Writer Applications and Community Bonding
 
 During the GSOD application period, I shared the following [documentation outline](https://github.com/micropython/micropython/pull/6098) that was reviewed by the community.
 
@@ -36,6 +36,14 @@ During the GSOD application period, I shared the following [documentation outlin
     * 4.2\. Pin Mapping
     * 4.3\. AF Mapping
     * 4.4\. The Pin Module
+
+During the community bonding period, I took tome to understand the project and refine this outline.
+
+# Doc Development
+
+During document development, 
+
+[Documenting MicroPython Internals]: https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Documenting MicroPython Internals"
 
 
 
