@@ -1,10 +1,12 @@
 # Introduction
 
-MicroPython is an alternate implementation of the Python programming language. It is aimed to be mostly compatible with Python 3.4 but has a subset of some of the functionality, especially data types and modules. MicroPython is lean and efficient to run on microcontrollers and resource-constrained environments [1]. The project is open source and has attracted many users and contributors over time. Documenting the project will foster more growth in users but also contributors of new features. Contributing to MicroPython usually involves working on either the core run time, porting to a new board/operating system, or maintaining a new library. This Google season of docs project focused on the documentation of the internals of the MicroPython project. The major themes being the inner workings of the interpreter itself, porting the language to a new platform, and creating a new module.
+MicroPython is an alternate implementation of the Python programming language. It is aimed to be mostly compatible with Python 3.4 but has a subset of some of the functionality, especially data types and modules. MicroPython is lean and efficient to run on microcontrollers and resource-constrained environments [1]. The project is open source and has attracted many users and contributors over time. Documenting the project will foster more growth in users but also contributors of new features. Contributing to MicroPython usually involves working on either the core run time, porting to a new board/operating system, or maintaining a new library.
+
+This Google Season of Docs project focused on the documentation of the internals of the MicroPython project. The major themes being the inner workings of the interpreter itself, porting the language to a new platform, and creating a new module.
 
 # Project Overview
 
-The project adds MicroPython internals documentation to the already established [](docs.micropython.org). From community feedback, one of the mentors, Jim Mussared advised we move this documentation under a “develop” section. The goal is to cover  MicroPython details from the perspective of a developer, working on the implementation of MicroPython itself. This will lead to a gentle contribution curve for anyone looking to get involved in the project.
+The project adds MicroPython internals documentation to the already established [documentation](docs.micropython.org). From community feedback, one of the mentors, Jim Mussared advised we move this documentation under the “develop” section. The goal was to cover  MicroPython details from the perspective of a developer, working on the implementation of MicroPython itself. This will lead to a gentle contribution curve for anyone looking to get involved in the project.
 
 # Technical Writer Applications and Community Bonding
 
@@ -37,11 +39,11 @@ During the GSOD application period, I shared the following [documentation outlin
     * 4.3\. AF Mapping
     * 4.4\. The Pin Module
 
-During the community bonding period, I took tome to understand the project and refine this outline.
+During the community bonding period, I took time to understand the project and refine this outline.
 
-# Doc Development
+# Document Development
 
-During document development, together with the mentors, we agreed to track project progress in the following project.
+During document development, together with the mentors, we agreed to track project progress using the following project.
 
 ![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Logo Title Text 1")
 
@@ -50,20 +52,20 @@ The following pull requests were reviewed on a development branch:
 
 ![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/chaps.PNG "Logo Title Text 1")
 
-After mentor reviews, a pull request was also submitted to upstream MicroPython and recieved reviews from
+After mentor reviews, a pull request was also submitted to upstream MicroPython and recieved reviews from the project mentors and
 different members in the community.
 
 ![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/finalgsod.PNG "Logo Title Text 1")
 
-This is the final pull request and at the time of writing this report, it is pending review from one of the
-maintainers before merge
+This is the final pull request and at the time of writing this report, it is still pending a final review from one of the
+maintainers before merge.
 
 # Summary of Contributions
 
 ## Opened PRs
 
 1. MicroPython Internals Outline
-    - [Link to pullrequest](https://github.com/micropython/micropython/pull/6098)
+    - [Link to pull request](https://github.com/micropython/micropython/pull/6098)
 2. MicroPython Internals Documentation
    - [Link to pull request](https://github.com/micropython/micropython/pull/6543)
    - [Documentation preview](https://micropythpn.readthedocs.io/en/docs-chap1/develop/index.html)
@@ -75,9 +77,9 @@ maintainers before merge
 
 # Miscellaneous
 
-I also, looked more into the garbage collection aspects of MicroPython and currently
+I also, looked into the garbage collection aspects of MicroPython and currently
 implementing copying to overcome the fragmentation that is the result of the current
-Mark-and-sweep gargabe collector in MicroPython. The idea is to achieve Mark-cpy collection
+Mark-and-Sweep gargabe collector in MicroPython. The idea is to achieve Mark-Copy or copying collection
 in constrained memory spaces such as those supported by MicroPython. This technique is detailed
 more in chapter 10.3 of the [Garbage collection handbook](https://www.amazon.ca/Garbage-Collection-Handbook-Management-Algorithms-ebook/dp/B01MRDA69B).
 
