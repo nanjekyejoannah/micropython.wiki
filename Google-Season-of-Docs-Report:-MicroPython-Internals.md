@@ -41,7 +41,9 @@ During the community bonding period, I took tome to understand the project and r
 
 # Doc Development
 
-During document development, 
+During document development,
+
+![alt text][[Documenting MicroPython Internals] 
 
 [Documenting MicroPython Internals]: https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Documenting MicroPython Internals"
 
