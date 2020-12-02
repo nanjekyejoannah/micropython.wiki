@@ -12,12 +12,33 @@ During the GSOD application period, I shared the following [documentation outlin
 
 * 1\. Introduction
     * 1.1\. MicroPython Vs CPython
-    * 1.3\. Getting Started 
+    * 1.2\. Getting Started 
     * 1.3\. Folder Structure
 * 2\. The MicroPython Core Runtime
-    * 1.1\. MicroPython Vs CPython
-    * 1.3\. Getting Started 
-    * 1.3\. Folder Structure
+    * 2.1\. The Grammar
+    * 2.2\. The Lexer
+    * 2.3\. The Parser
+    * 2.4\. The Compiler
+    * 2.5\. Memory Management
+    * 2.6\. Optimizations
+    * 2.7\. Support for C Modules
+    * 2.8\. Writing Tests
+    * 2.9\. Adding a Core Module
+    * 2.10\. The Public API
+    * 2.11\. The Dynamically Loaded Modules
+    * 2.12\. What really Happens when you run a MicroPython Program
+* 3\. Implementing a MicroPython Library
+    * 3.1\. The Source files Structure
+    * 3.2\. Compiling for a Port
+    * 3.3\. MicroPython Library Management
+* 4\. Porting MicroPython to a new Platform
+    * 4.1\. Getting Started
+    * 4.2\. Pin Mapping
+    * 4.3\. AF Mapping
+    * 4.4\. The Pin Module
+
+
+
 
 
 
