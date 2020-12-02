@@ -41,16 +41,43 @@ During the community bonding period, I took tome to understand the project and r
 
 # Doc Development
 
-During document development,
+During document development, together with the mentors, we agreed to track project progress in the following project.
 
-Inline-style: 
 ![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/gsodproj.PNG "Logo Title Text 1")
 
+Documemt development was iterative and incremental, and mentors reviewed every chapter as and when it was written.
+The following pull requests were reviewed on a development branch:
+
+![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/chaps.PNG "Logo Title Text 1")
+
+After mentor reviews, a pull request was also submitted to upstream MicroPython and recieved reviews from
+different members in the community.
+
+![alt text](https://github.com/nanjekyejoannah/micropython/blob/master/finalgsod.PNG "Logo Title Text 1")
+
+This is the final pull request and at the time of writing this report, it is pending review from one of the
+maintainers before merge
+
+# Summary of Contributions
+
+## Opened PRs
+
+1. MicroPython Internals Outline
+- [Link to pullrequest](https://github.com/micropython/micropython/pull/6098)
+2. MicroPython Internals Documentation
+- [Link to pull request](https://github.com/micropython/micropython/pull/6543)
+- [Documentation preview](https://micropythpn.readthedocs.io/en/docs-chap1/develop/index.html)
+
+## Opened issues
+
+1. https://github.com/micropython/micropython/issues/6440
+2. https://github.com/micropython/micropython/issues/6097
 
 
 
 
 
 
-1. https://github.com/micropython/micropython
+
+
 
